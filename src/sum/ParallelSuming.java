@@ -1,4 +1,4 @@
-package parallelprocessing.parkinglot;
+package sum;
 
 import java.awt.List;
 import java.util.ArrayList;
